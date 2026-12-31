@@ -1,3 +1,17 @@
+> [!NOTE]
+> **Temporary fork: Lightning 2.6.6 with jsonargparse 5 support.** Not an official Lightning release.
+>
+> The `jsonargparse-v5-on-2.6.6` branch is the `2.6.6` tag plus three upstream commits that make `LightningCLI` work
+> with jsonargparse 5, each cherry-picked with its author and source commit recorded:
+>
+> - [#21747](https://github.com/Lightning-AI/pytorch-lightning/pull/21747) and
+>   [#21906](https://github.com/Lightning-AI/pytorch-lightning/pull/21906), merged upstream after the 2.6 branch was
+>   cut; the third builds on them.
+> - [#22014](https://github.com/Lightning-AI/pytorch-lightning/pull/22014) by the jsonargparse author, still open.
+>
+> One further commit sets the version to `2.6.6+jsonargparse5`, raises the jsonargparse bound and adds this note.
+> Use an official release instead once one supports jsonargparse 5.
+
 <div align="center">
 
 <img alt="Lightning" src="https://pl-bolts-doc-images.s3.us-east-2.amazonaws.com/app-2/ptl_banner.png" width="800px" style="max-width: 100%;">
